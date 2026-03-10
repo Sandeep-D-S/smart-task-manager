@@ -1,0 +1,22 @@
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #212529;
+  --accent: #0d6efd;
+}
+[data-theme="dark"]{
+  --bg: #0b1220;
+  --card: #0f1720;
+  --text: #e6eef8;
+  --accent: #4aa3ff;
+}
+body{
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+.header-brand { font-weight:700; }
+.task-card { margin-bottom: 0.75rem; }
+.board-placeholder { border: 2px dashed rgba(0,0,0,0.08); padding: 1rem; border-radius: 4px; background: var(--card); }
+.cell-dragging { opacity: 0.6; }
+.footer { background: transparent; }
